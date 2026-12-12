@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.claude/
+.streamlit/secrets.toml
+# Full dataset (52 MB); the app uses data/phishing_dataset_slim.csv.gz instead
+data/phishing_dataset.csv
+data/phishing_dataset.csv.tmp
+# Generated at runtime
+data/emails.jsonl
+data/decisions.jsonl
